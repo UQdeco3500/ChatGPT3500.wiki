@@ -2,6 +2,7 @@
 ## Team charter
 ## Presentation
 # Week 7
+During the week we each had to interview a target user, analyse the results of the interviews and design a corresponding function, and then complete the initial drawing of a low-prototype based on the designed function.
 ## Interview
 ### Interview Questions
 For our entire project we pre-designed 8 questions during the interview phase. <br>
@@ -163,6 +164,7 @@ According to the user findings, we listed some design opportunities which become
 ![low-prototype](https://github.com/UQdeco3500/ChatGPT3500/blob/44d4a362402e82bdbd70f0325a4a90ca84af0af0/image/Low-Prototype%201.png) <br>
 ### [Low-prototype miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)
 # Week 8
+During this week we will be completing the low-prototype. And the first user tests will be conducted based on the low-prototype.
 ## Low-Prototype
 At the beginning of week 8 we refined the Low-Prototype, as detailed in [week 7](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#low-prototype).
 ### [Low-prototype miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)
