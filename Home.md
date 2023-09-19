@@ -9,15 +9,15 @@
 ### [week 6](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-6)
 * Team charter
 * Presentation
-### week 7
+### [week 7](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-7)
 * Interview
 * Low-Prototype
-### week 8
+### [week 8](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-8)
 * Low-Prototype
 * User test
-### week 9
+### [week 9](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-9)
 * First Iteration
 * Mid-Prototype
-### week 10
-### week 11
-### week 12
+### [week 10](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-10)
+### [week 11](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-11)
+### [week 12](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-12)
