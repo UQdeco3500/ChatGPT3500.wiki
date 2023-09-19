@@ -1,4 +1,4 @@
-# Project Introduction
+# [Project Introduction](https://github.com/UQdeco3500/ChatGPT3500.wiki.git)
 * Promble scape
 * Domian
 * Target audience
