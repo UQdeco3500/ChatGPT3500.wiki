@@ -1,9 +1,9 @@
 # [Project Introduction](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction)
-* Promble scape
-* Domian
-* Target audience
-* Concept
-* Design opportunity
+* [Promble scape](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#promble-scape)
+* [Domian](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#domian)
+* [Target audience](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#target-audience)
+* [Concept](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#concept)
+* [Design opportunity](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#design-opportunity)
 
 # [Team Work](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work)
 ### [week 6](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-6)
