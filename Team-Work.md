@@ -3,7 +3,7 @@
 ### Presentation
 ## Week 7
 ### Interview
-##### * Interview Questions
+##### Interview Questions
         _ How much money do you spend on food every week?
         _ What are your criteria for a healthy diet?
         _ What food do you buy/eat most frequently?
