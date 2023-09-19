@@ -162,8 +162,26 @@ According to the user findings, we listed some design opportunities which become
 **Based on the functionality proposed above, we designed a first version of the low-prototype:** <br>
 ![low-prototype](https://github.com/UQdeco3500/ChatGPT3500/blob/44d4a362402e82bdbd70f0325a4a90ca84af0af0/image/Low-Prototype%201.png) <br>
 ### [Low-prototype miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)
-## Week 8
-## Week 9
-## Week 10
-## Week 11
-## Week 12
+# Week 8
+## Low-Prototype
+At the beginning of week 8 we refined the Low-Prototype, as detailed in [week 7](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#low-prototype).
+### [Low-prototype miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)
+
+## User test
+### User test process
+After completing the Low-Prototype we performed the first user test on the prototype. <br>
+The picture is a record of what we did during the test: <br>
+![frist user test](https://github.com/UQdeco3500/ChatGPT3500/blob/50ccf9a427ba5454f42f87fe48578b1ceb9d1cda/image/first%20user%20test.jpg)
+### [user test miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)
+
+### User test Findings
+From the think aloud user test, we have drawn a few design implications: <br>
+1. Add the function to rank and comment on food box so other user can see each other's reflection and improve social function.
+1. Change pick up function to delivery directly, so we need to add the address function in profile page.
+1. Group distinguishing is not clear, some user mentioned that they are unable to understand the differences between groups shown on the page, we may further illustrate the difference on budget in UI design.
+1. Enable restaurant merchant to add in group chatting and they can post promotions and news in the chat according to the price category so users in group can know and discuss. This function could also enhance social features.
+1. The main page food box is not clear enough, we could better classify choices of cooked and read-to eat food and original materials for users.
+# Week 9
+# Week 10
+# Week 11
+# Week 12
