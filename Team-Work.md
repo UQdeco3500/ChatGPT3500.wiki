@@ -161,7 +161,7 @@ According to the user findings, we listed some design opportunities which become
 ### Prototype Design
 **Based on the functionality proposed above, we designed a first version of the low-prototype:** <br>
 ![low-prototype](https://github.com/UQdeco3500/ChatGPT3500/blob/44d4a362402e82bdbd70f0325a4a90ca84af0af0/image/Low-Prototype%201.png) <br>
-**[Low-prototype miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)**
+### [Low-prototype miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)
 ## Week 8
 ## Week 9
 ## Week 10
