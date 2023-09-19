@@ -1,17 +1,167 @@
-## Week 6
-### Team charter
-### Presentation
-## Week 7
-### Interview
-##### Interview Questions
-      * How much money do you spend on food every week?
-      * What are your criteria for a healthy diet?
-      * What food do you buy/eat most frequently?
-      * Do you usually eat alone or with friends?
-      * Do you eat more often at home or outside?
-      * What does healthy mean to you? 
-      * How do you generally allocate food and other living expenses? 
-Do you have a habit of saving money? If yes, what are your tips for saving money? 
+# Week 6
+## Team charter
+## Presentation
+# Week 7
+## Interview
+### Interview Questions
+For our entire project we pre-designed 8 questions during the interview phase. <br>
+1. How much money do you spend on food every week? <br>
+1. What are your criteria for a healthy diet? <br>
+1. What food do you buy/eat most frequently? <br>
+1. Do you usually eat alone or with friends? <br>
+1. Do you eat more often at home or outside? <br>
+1. What does healthy mean to you? <br>
+1. How do you generally allocate food and other living expenses? <br>
+1. Do you have a habit of saving money? If yes, what are your tips for saving money? <br>
+### Interview Results
+During the interviews we modified, deleted or changed questions based on each person's responses during the interview to get a more complete picture of the interview. <br>
+
+_**Qingyi Wang**_ <br>
+How much do you spend on food each week? <br>
+I usually spend about 150 Australian dollars, 120 Australian dollars to eat out and 30 Australian dollars to buy food at home.
+
+So what percentage of your money do you think you spend on food every month? <br>
+40%, excluding rent.
+
+What are your standards for healthy eating? <br>
+Generally speaking, for me, it is a combination of vegetarian food with less oil and less salt. I eat at least 50g of protein every day, and the fat can be a little less, 20 to 30g of fat, vegetables, normal daily intake, vitamins and dietary fiber, as long as the energy is enough.
+
+What foods do you buy/eat most often? <br>
+Just eggs, milk and chicken
+
+Do you usually eat alone or with friends? <br>
+It depends on the situation. It is better to eat with friends. There is no problem in eating alone.
+
+Do you eat more at home or out? <br>
+I eat out a lot and am too lazy to cook. I don’t want to cook because I don’t have time. Even if I don’t have money, I will consider eating out first.
+
+What does health mean to you? <br>
+It should always be kept in mind that although I like to eat out, I will weigh some restaurants to see which one is healthier and choose to eat in a healthy restaurant. But I still eat whatever I want and don’t care too much about my own health standards.
+
+Do you deliberately ask to eat healthily or do you just keep your appetite? <br>
+Even though I have healthy eating standards I still follow my appetite and eat whatever I want.
+
+_**Xiyue Chen**_ <br>
+background: <br>
+Master in business; First year of study; It is quite good, I only have class on monday and tuesday, so I feel that I am not quite busy at the time.
+
+How much money do you spend on food every week? <br>
+I usually spend $100 on food every week。
+
+What are your criteria for a healthy diet? <br>
+I think a healthy diet means less oil and less sugar, and more vegetables and fruit!
+
+What food do you buy/eat most frequently? <br>
+Bread is my favorite, so every time I go to wws, I definitely buy bread. I mean, usually I would buy wholemeal bread, or croissants or just bagels.
+
+Do you usually eat alone or with friends? <br>
+I usually eat with my roommate at home, because we do not have so many classes, and we are not working currently, so most of the time we would stay at home. When I have classes, I prefer to go home after classes and then eat at home with my roommate.
+
+Do you eat more often at home or outside? <br>
+I eat at home more than outside, because I need to save money, and also cooking at home is healthier.
+
+What does healthy mean to you? <br>
+Healthy means to live longer haha…and it also means while I eat healthier, I could maintain good body shape, and not need to worry about gaining weight, so that I could wear whatever I want. 
+
+How do you generally allocate food and other living expenses? <br>
+I think lots of my living expenses are used to buy food. I do not have many desires to go shopping, and I think my clothes, makeup and other living needs are sufficient, yeah so most of the time I would buy food.
+
+Do you have a habit of saving money? If yes, what are your tips for saving money? <br>
+I do have a habit of saving money, tips, emm I think the tips are do not go shopping, and buy only what you need.
+
+_**Yangliang Liang**_ <br>
+How much money do you spend on food every week? <br>
+It costs about 1,400 a month to eat at home and an average of 400 a month to eat out.
+
+What are your criteria for a healthy diet? <br>
+I think a healthy diet is one with clean food ingredients and high protein content, such as meat, soy products, and milk. Or rich in dietary fiber and vitamins such as vegetables and fruits.
+
+Where do you typically learn about these health topics? <br>
+I usually learn about healthy foods through Douyin or other online video explanations. Sometimes my parents will also tell me which foods are healthy.
+
+What food do you buy/eat most frequently? <br>
+Most of the consumption of 1400 is 1. Meat 2. Fruit 3. Dairy products 4. Beverages
+
+Do you usually eat alone or with friends? <br>
+I prefer to finish cooking and share it with friends, because I think it is too lonely to cook and eat alone, and it will be very troublesome to cook and wash the dishes alone, so when I eat alone, I may Consider simpler meals。
+
+Do you eat more often at home or outside? <br>
+I must have eaten a lot at home
+
+What does healthy mean to you? <br>
+I think diet has the greatest impact on people's bodies. Eating has a greater impact on physical health than exercise. If you want a healthy body, developing a healthy eating habit is more important than developing an exercise habit.
+
+_**Jianing Li**_ <br>
+How much money do you spend on food every week? <br>
+There are quite a few, I often go out to eat, so I usually eat for about 300 yuan per week, just by myself.
+
+What are your criteria for a healthy diet? <br>
+According to the government or WHO, there is a table with a triangle that says what kind of rice and noodles you want to eat, and how much meat, eggs, and milk you want to eat. I think it's just following the table and eating all the required nutrients, including all kinds of vegetables and fruits.
+
+What food do you buy/eat most frequently? <br>
+I think I buy drinks quite frequently, especially in coffee shops where I often buy some essential items such as bread, milk, and vegetables. I also buy cooked meat and yogurt every week.
+
+Do you usually eat alone or with friends? <br>
+Either with friends or with my mom
+
+Do you eat more often at home or outside? <br>
+I usually eat out most of the time.
+
+What does healthy mean to you? <br>
+I think the definition of health is that as long as you feel that there is nothing wrong with it and then eat it without any obvious symptoms, such as crazy acne, poor sleep, or stomach pain, then you can prove that you are eating well and maintain your current lifestyle.
+
+_**Ziyan Pang**_ <br>
+possible background question: major, which year of study, study life <br>
+Public Relation, Year 1 Master
+
+How much money do you spend on food every week? <br>
+$300, will spend more if you eat outside more, maybe $500-$600.
+
+What are your criteria for a healthy diet? <br>
+The first important thing is clean, then delicious, and the third is less oil and less salt.
+
+What food do you buy/eat most frequently? <br>
+I eat Chinese food most frequently, I like to eat chicken, beef and broccoli.
+
+Do you usually eat alone or with friends? <br>
+I usually eat alone.
+
+Do you eat more often at home or outside? <br>
+I usually eat alone at home as it’s healthier to cook and eat at home.
+
+What does healthy mean to you? <br>
+I think both diet and exercise are important to keep a healthy body, but to me I pay more attention to diet as I'm too lazy to do exercise, thus, I care more about diet to keep myself healthy.
+
+Do you pay a lot of attention to your health in your diet? Do you think that budget will limit your diet health? (ziyan) <br>
+Occasionally, there are days a week when I control myself from eating light and healthy foods. 
+Yes, healthy food selling outside is not cheap, that’s why I prefer to cook and eat at home more, even though sometimes I feel it’s troublesome but I have no choice if I short of money.
+
+### Interview Findings
+Based on the Interview we observe the following key messages. <br>
+1. Most of the interviewees found that healthy food is too expensive to eat everyday.
+1. Many interviewees prefer to eat at home because they think eating outside is more expensive than cooking at home.
+1. Most interviewees agree that healthy eating means less oil, less salt, and some of them get a deeper understanding of healthy diet like clean food ingredients.
+1. Most interviewees prefer to eat with friends, such as eating outside with friends or cooking and eating together at home.
+1. Most interviewees believe that healthy eating enables them to get a stronger body.
+
+## Low-Prototype
+### Function Design
+According to the user findings, we listed some design opportunities which become our main functionalities for the first version of low-fi prototype: <br>
+* Shopping page
+* Food classification (food box/ protein/ high-quality fat/…)
+* Search function
+* After selecting the food, enter the shopping cart. It can be boxed or purchased individually.
+* Initiate a group order
+* The initiator first matches the food he wants to buy based on nutritional dietary standards (Mediterranean), and finally calculates the price of a box
+* Group chat
+* The group chat enables users to see the prices of the orders that different initiators are waiting for, and allows for joining a group order. 
+* Recommendation map
+* Nearby restaurants with healthy food
+* profile
+### Prototype Design
+**Based on the functionality proposed above, we designed a first version of the low-prototype:** <br>
+![low-prototype](https://github.com/UQdeco3500/ChatGPT3500/blob/44d4a362402e82bdbd70f0325a4a90ca84af0af0/image/Low-Prototype%201.png) <br>
+**[Low-prototype miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)**
 ## Week 8
 ## Week 9
 ## Week 10
