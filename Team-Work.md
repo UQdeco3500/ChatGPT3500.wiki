@@ -1,4 +1,6 @@
 ## Week 6
+### Team charter
+### Presentation
 ## Week 7
 ## Week 8
 ## Week 9
