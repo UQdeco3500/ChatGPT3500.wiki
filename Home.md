@@ -7,9 +7,17 @@
 
 # Team Work
 ### week 6
+* Team charter
+* Presentation
 ### week 7
+* Interview
+* Low-Prototype
 ### week 8
+* Low-Prototype
+* User test
 ### week 9
+* First Iteration
+* Mid-Prototype
 ### week 10
 ### week 11
 ### week 12
