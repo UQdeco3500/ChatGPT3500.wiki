@@ -1,3 +1,9 @@
-Welcome to the ChatGPT3500 wiki!
+# Project Introduction
+* Promble scape
+* Domian
+* Target audience
+* Concept
+* Design opportunity
 
-# hello
+# Team Work
+* week 6
