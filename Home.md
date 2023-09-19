@@ -8,8 +8,8 @@
 # [Team Work](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work)
 ### week 6
 * [week 6](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-6)
-* Team charter
-* Presentation
+* [Team charter](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#team-charter)
+* [Presentation](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#presentation)
 ### week 7
 * [week 7](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-7)
 * [Interview](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#interview)
