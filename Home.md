@@ -6,7 +6,7 @@
 * Design opportunity
 
 # [Team Work](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work)
-### week 6
+### [week 6](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-6)
 * Team charter
 * Presentation
 ### week 7
