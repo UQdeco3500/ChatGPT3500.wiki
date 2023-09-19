@@ -183,6 +183,9 @@ From the think aloud user test, we have drawn a few design implications: <br>
 1. Group distinguishing is not clear, some user mentioned that they are unable to understand the differences between groups shown on the page, we may further illustrate the difference on budget in UI design.
 1. Enable restaurant merchant to add in group chatting and they can post promotions and news in the chat according to the price category so users in group can know and discuss. This function could also enhance social features.
 1. The main page food box is not clear enough, we could better classify choices of cooked and read-to eat food and original materials for users.
+
+### After Iteration of User test
+
 # Week 9
 # Week 10
 # Week 11
