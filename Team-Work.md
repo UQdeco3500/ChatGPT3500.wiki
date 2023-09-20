@@ -1,5 +1,6 @@
 # Week 6
 ## Team charter
+![team charter](https://github.com/UQdeco3500/ChatGPT3500/blob/a2322f9fce9674be275d88cdddb2d6e74e212a45/image/team%20charter.jpeg)
 ## Presentation
 # Week 7
 During the week we each had to interview a target user, analyse the results of the interviews and design a corresponding function, and then complete the initial drawing of a low-prototype based on the designed function.
