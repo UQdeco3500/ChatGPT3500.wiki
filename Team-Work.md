@@ -2,7 +2,7 @@
 ## Team charter
 ![team charter](https://github.com/UQdeco3500/ChatGPT3500/blob/a2322f9fce9674be275d88cdddb2d6e74e212a45/image/team%20charter.jpeg)
 ## Presentation
-### [Presentation PPT](https://www.canva.com/design/DAFsvMgR1Bc/-Jdzo8S9OrpFre8e_s-jug/editutm_content=DAFsvMgR1Bc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+### [Presentation PPT](https://www.canva.com/design/DAFsvMgR1Bc/-Jdzo8S9OrpFre8e_s-jug/view)
 * Problem Space: <br>There is a lack of public information about healthy eating, which has a certain impact on (public) health and society as a whole.
 * Domain: <br>
 Nutrition & eating Healthy eating habits
