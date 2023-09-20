@@ -29,4 +29,4 @@
 ### week 12 -
 * [week 12](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-12)
 
-# [Reference]()
+# [Reference](https://github.com/UQdeco3500/ChatGPT3500/wiki/Reference)
