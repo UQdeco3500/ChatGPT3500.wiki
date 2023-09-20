@@ -7,3 +7,6 @@ University students with limited monthly living expenses
 ## Concept:
 Improve access to healthy eating information and healthy food intake for low-income people within a limited economy.
 ## Design opportunity:
+1.Keep healthy
+2.Keep personalized diet
+3.Keep inexpensive
