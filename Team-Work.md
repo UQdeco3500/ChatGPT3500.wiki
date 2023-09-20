@@ -10,8 +10,7 @@ Nutrition & eating Healthy eating habits
 People who show concerns to health regarding dietary habits but lack relevant knowledge and self-discipline.
 * Concept: <br> Healthy diet/lifestyle, personalized diet option, diet plan, habit formation
 * Design Opportunity: <br>
-At a time when more and more people are concerned about health issues, designing a system to help the target population make better choices about the foods they eat is crucial, because most of the public is lacking information about healthy eating. However, different people may have different food preferences. In this case, how to design the system more effectively to meet the different nutritional needs of individuals is something to consider. 
-
+At a time when more and more people are concerned about health issues, designing a system to help the target population make better choices about the foods they eat is crucial, because most of the public is lacking information about healthy eating. However, different people may have different food preferences. In this case, how to design the system more effectively to meet the different nutritional needs of individuals is something to consider. <br>
 **Keep a healthy and personalized diet.**
 # Week 7
 During the week we each had to interview a target user, analyse the results of the interviews and design a corresponding function, and then complete the initial drawing of a low-prototype based on the designed function.
