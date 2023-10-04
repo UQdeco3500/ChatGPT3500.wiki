@@ -6,7 +6,7 @@
 * [Design opportunity](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#design-opportunity)
 
 # [Team Work](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work)
-### week 6 - Presentation
+## week 6 - Presentation
 * [week 6](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-6)
 * [Team charter](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#team-charter)
 * [Presentation](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#presentation)
