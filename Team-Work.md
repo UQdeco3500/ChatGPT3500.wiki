@@ -215,7 +215,7 @@ After completing the iteration we immediately started working on the medium fide
 ![mid-prototype](https://github.com/UQdeco3500/ChatGPT3500/blob/488cf0f67cc402fb11263f20742c98720edb92cc/image/mid2.png)
 ### [XD view link](https://xd.adobe.com/view/d2bb0182-2735-4901-9e0e-74fc97b7ba95-87e8/)
 ### XD display:
-![XD display](https://github.com/UQdeco3500/ChatGPT3500/blob/2d31b535fb68b5264abb444d7ef5c93e301e68d4/image/XD-view.gif)
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/2d31b535fb68b5264abb444d7ef5c93e301e68d4/image/XD-view.gif" width="300px">
 
 # Week 10
 This week we started with a second user test (User evaluation) based on the mid-prototype to summarise and update our design. After this work, the team started to prepare for the final high-fidelity prototype, and by the end of the week we had finished collecting the pre-production materials (text descriptions of the products in the app, pictures).<br>
