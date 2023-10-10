@@ -195,9 +195,52 @@ From the think aloud user test, we have drawn a few design implications: <br>
 1. Enable restaurant merchant to add in group chatting and they can post promotions and news in the chat according to the price category so users in group can know and discuss. This function could also enhance social features.
 1. The main page food box is not clear enough, we could better classify choices of cooked and read-to eat food and original materials for users.
 
-### After Iteration of User test
-
 # Week 9
+During this week we'll be completing the first iteration of functionality and design, and finishing up mid-prototype development.<br>
+## First Iteration
+This week we started by modifying and enriching the low-fidelity model based on the previous user test to make the app's functionality more reasonable and useful.<br>
+Modifications to the prototype include, but are not limited to:<br>
+1. Add comment, address
+1. Do not require pickup feature in the app
+1. After payment is completed, add a page to display the delivery time
+1. Restaurants merchandise can join group chats, post group purchase packages, etc...
+1. Clarify the things on the homepage (food box, food raw materials and prepared cooked food in restaurants) and search again for the classified words
+
+![low-prototype](https://github.com/UQdeco3500/ChatGPT3500/blob/488cf0f67cc402fb11263f20742c98720edb92cc/image/Low-Prototype%202.png)
+
+### [Low-prototype miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)
+## Mid-Prototype
+After completing the iteration we immediately started working on the medium fidelity prototype. We used **Abode XD** as the prototyping software for the medium-fidelity prototype, because our team is most proficient in this software, and the view function of Abode XD is very convenient for subsequent user testing.<br>
+### XD prototype drawings:
+![mid-prototype](https://github.com/UQdeco3500/ChatGPT3500/blob/488cf0f67cc402fb11263f20742c98720edb92cc/image/mid2.png)
+### [XD view link](https://xd.adobe.com/view/d2bb0182-2735-4901-9e0e-74fc97b7ba95-87e8/)
+### XD display:
+
 # Week 10
+This week we started with a second user test (User evaluation) based on the mid-prototype to summarise and update our design. After this work, the team started to prepare for the final high-fidelity prototype, and by the end of the week we had finished collecting the pre-production materials (text descriptions of the products in the app, pictures).<br>
+## User test (User evaluation)
+### test results:
+We found three participants to do the user evaluation of our mid-fidelity prototype mentioned above. We used Think Aloud method to ask users click each of the buttons to view through different pages and record their impressions and feedback of our current prototype using Miro board. The results are shown below.<br>
+![user evaluation results](https://github.com/UQdeco3500/ChatGPT3500/blob/488cf0f67cc402fb11263f20742c98720edb92cc/image/mid-user%20test.png)
+### New design implications
+From the think aloud user test, we found that users are somewhat clear about what our application is about. For example, they could understand that our app allows user to use group order to purchase healthy food in cheaper ways, and they think the overall design style of our interfaces is comfortable. However, there are some features in the prototype that causes confusion from the participants. For example, users are not understanding ‘find health’ in the map interfaces, and they are not understanding how to join group order as there are no detailed page to demonstrate this interaction process.<br>
+Based on the user test and findings, we have drawn a few design implications:
+1. Change terms easier for user to understand.
+1. Show delivery status
+1. Change map title "find health" - " find healthy restaurant"
+1. Add function of selecting preferable materials in box.
+1. Make group order function clearer.
+In future progress, there are also some possibilities for us to improve the prototype, includes:<br>
+1. Research function that allows user to find their food directly
+1. New features in the map page to make it compatible with existing apps on the internet.
+### New iterated mid-fidelity prototype
+Based on the user tests and design implications summarised last week, we iterated the mid-fidelity prototype and improve it.<br>
+detailed in [mid-prototype](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work/_edit#mid-prototype)
+## Assets Finding
+Firstly, since our app mainly allow users to buy healthy food product together with other users or individually, we absolutely need various assets to show the detail of each food product.<br>
+We found the Mediterranean diet among many healthy diets as the main healthy plan of our app, and we found each asset based on what is included in a Mediterranean diet. For example, as images shown below, almond is a kind of raw food material that could be included in Mediterranean diet, so we found the royalty free image of almond and using one simple sentence to describe the benefit of almond, and document all the references of our asset resources.<br> 
+### Example:
+![Asset example](https://github.com/UQdeco3500/ChatGPT3500/blob/aa3560c95e5a4b3166692eb87110d852349007a1/image/Asset%20example.png)
+### [All Asset](https://github.com/UQdeco3500/ChatGPT3500/tree/e01cf3cc62411f738d4f0c340d0e5dfd4c1cd1ad/asset)
 # Week 11
 # Week 12
