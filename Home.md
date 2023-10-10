@@ -20,10 +20,12 @@
 * [User test](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#user-test)
 ### week 9 - First Iteration & Mid-Prototype (Stand-up One)
 * [week 9](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-9)
-* [First Iteration]()
-* [Mid-Prototype]()
-### week 10 -
+* [First Iteration](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#first-iteration)
+* [Mid-Prototype](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#mid-prototype)
+### week 10 - User test(User evaluation) & Assets Finding
 * [week 10](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-10)
+* [User test(User evaluation)](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#user-test-user-evaluation)
+* [Assets Finding](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#assets-finding)
 ### week 11 -
 * [week 11](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-11)
 ### week 12 -
