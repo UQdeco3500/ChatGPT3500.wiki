@@ -235,7 +235,7 @@ In future progress, there are also some possibilities for us to improve the prot
 1. New features in the map page to make it compatible with existing apps on the internet.
 ### New iterated mid-fidelity prototype
 Based on the user tests and design implications summarised last week, we iterated the mid-fidelity prototype and improve it.<br>
-detailed in [mid-prototype](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work/_edit#mid-prototype)
+detailed in [mid-prototype](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#mid-prototype)
 ## Assets Finding
 Firstly, since our app mainly allow users to buy healthy food product together with other users or individually, we absolutely need various assets to show the detail of each food product.<br>
 We found the Mediterranean diet among many healthy diets as the main healthy plan of our app, and we found each asset based on what is included in a Mediterranean diet. For example, as images shown below, almond is a kind of raw food material that could be included in Mediterranean diet, so we found the royalty free image of almond and using one simple sentence to describe the benefit of almond, and document all the references of our asset resources.<br> 
