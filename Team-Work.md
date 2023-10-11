@@ -240,6 +240,12 @@ detailed in [mid-prototype](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-
 ## Assets Finding
 Firstly, since our app mainly allow users to buy healthy food product together with other users or individually, we absolutely need various assets to show the detail of each food product.<br>
 We found the Mediterranean diet among many healthy diets as the main healthy plan of our app, and we found each asset based on what is included in a Mediterranean diet. For example, as images shown below, almond is a kind of raw food material that could be included in Mediterranean diet, so we found the royalty free image of almond and using one simple sentence to describe the benefit of almond, and document all the references of our asset resources.<br> 
+### Mediterranean diet
+A factor to consider with heart disease is the link of dietary patterns to foods which cause inflammation. This is found in the typical western style, takeaway driven lifestyle. The Mediterranean diet works against this CVD causation, particularly with its fish intake being rich in Omega 3 fatty acids, which thin the blood and improves vessel elasticity. Likeliness of blood clots and blocking blood flow is therefore lowered considerably with these food choices, which is yet another benefit to the Mediterranean diet decreasing risk of CVD.<br>
+
+The seminal study providing evidence for the benefits of the Mediterranean diet is the PREDIMED study, which is a randomised controlled trial on over 7000 individuals. This study showed that the Mediterranean diet can significantly reduce the incidence of cardiovascular disease events over a relatively long period of time.<br>
+
+The new mediterranean diet pyramid has the same food categories but advocates for less carbs since modern life is more sedentary.The Mediterranean diet and the macrobiotic diet are both great for heart health, obesity, and chronic disease because of the large portions of food being healthy vegetables, fruits, nuts, seeds, and grains. <br>
 ### Example:
 ![Asset example](https://github.com/UQdeco3500/ChatGPT3500/blob/aa3560c95e5a4b3166692eb87110d852349007a1/image/Asset%20example.png)
 ### [All Asset](https://github.com/UQdeco3500/ChatGPT3500/tree/e01cf3cc62411f738d4f0c340d0e5dfd4c1cd1ad/asset)
