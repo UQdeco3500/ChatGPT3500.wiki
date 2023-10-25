@@ -1,9 +1,9 @@
 # Hello! Welcome ChatGPT3500!
-## [Proposal](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-6)
-## [Stand-up one](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-9)
-## [Stand-up two](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-11)
-## [Design Process]()
-## [Ethical Considerations]()
+### [Proposal](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-6)
+### [Stand-up one](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-9)
+### [Stand-up two](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-11)
+### [Design Process]()
+### [Ethical Considerations]()
 
 # [Project Introduction](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction)
 * [Promble scape](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#promble-scape)
