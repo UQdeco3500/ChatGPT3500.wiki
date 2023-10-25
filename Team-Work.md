@@ -199,7 +199,7 @@ From the think aloud user test, we have drawn a few design implications: <br>
 1. Enable restaurant merchant to add in group chatting and they can post promotions and news in the chat according to the price category so users in group can know and discuss. This function could also enhance social features.
 1. The main page food box is not clear enough, we could better classify choices of cooked and read-to eat food and original materials for users.
 
-# Week 9
+# Week 9 (***Stand-up one***)
 During this week we'll be completing the first iteration of functionality and design, and finishing up mid-prototype development.<br>
 ## First Iteration
 This week we started by modifying and enriching the low-fidelity model based on the previous user test to make the app's functionality more reasonable and useful.<br>
@@ -253,5 +253,5 @@ The new mediterranean diet pyramid has the same food categories but advocates fo
 ### Example:
 ![Asset example](https://github.com/UQdeco3500/ChatGPT3500/blob/aa3560c95e5a4b3166692eb87110d852349007a1/image/Asset%20example.png)
 ### [All Asset](https://github.com/UQdeco3500/ChatGPT3500/tree/e01cf3cc62411f738d4f0c340d0e5dfd4c1cd1ad/asset)
-# Week 11
+# Week 11 (***Stand-up two***)
 # Week 12
