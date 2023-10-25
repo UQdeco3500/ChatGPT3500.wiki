@@ -3,7 +3,7 @@
 ### [Stand-up one](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-9)
 ### [Stand-up two](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-11)
 ### [Design Process](https://github.com/UQdeco3500/ChatGPT3500/wiki/Design-Process)
-### [Ethical Considerations]()
+### [Ethical Considerations](https://github.com/UQdeco3500/ChatGPT3500/wiki/Ethical-Considerations)
 
 # [Method](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work)
 ### week 6 - Proposal & Presentation
