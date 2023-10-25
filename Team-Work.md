@@ -5,6 +5,8 @@
 ![proposal page 3](https://github.com/UQdeco3500/ChatGPT3500/blob/24ac47a682961ff8a6dad1acc91ede19aa51bf63/image/page%203.png)
 ![proposal page 4](https://github.com/UQdeco3500/ChatGPT3500/blob/24ac47a682961ff8a6dad1acc91ede19aa51bf63/image/page%204.png)
 ![proposal page 5](https://github.com/UQdeco3500/ChatGPT3500/blob/24ac47a682961ff8a6dad1acc91ede19aa51bf63/image/page%205.png)
+### Story Book
+![story book](https://github.com/UQdeco3500/ChatGPT3500/blob/f1a82421b4545862dfc3b0709092a9a743f31b6c/image/story%20book.png)
 ## Presentation
 ### [Presentation PPT](https://www.canva.com/design/DAFsvMgR1Bc/-Jdzo8S9OrpFre8e_s-jug/view)
 * Problem Space: <br>There is a lack of public information about healthy eating, which has a certain impact on (public) health and society as a whole.
