@@ -5,7 +5,7 @@
 ### [Design Process](https://github.com/UQdeco3500/ChatGPT3500/wiki/Design-Process)
 ### [Ethical Considerations]()
 
-# [Team Work](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work)
+# [Method](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work)
 ### week 6 - Proposal & Presentation
 * [week 6](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-6)
 * [Proposal](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#team-charter)
