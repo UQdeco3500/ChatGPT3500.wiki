@@ -313,3 +313,5 @@ We mainly display three aspects in the poster
 
 ## Flyer:
 <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/62b65a3fe169aa5408bc6185f186c8f805e30219/tradeshow/flyer%201.jpg" width="600" alt="flyer 1" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/62b65a3fe169aa5408bc6185f186c8f805e30219/tradeshow/flyer%202.jpg" width="600" alt="flyer 2" />
+### [Flyer 1 link](https://github.com/UQdeco3500/ChatGPT3500/blob/62b65a3fe169aa5408bc6185f186c8f805e30219/tradeshow/flyer%201.jpg)
+### [Flyer 2 link](https://github.com/UQdeco3500/ChatGPT3500/blob/62b65a3fe169aa5408bc6185f186c8f805e30219/tradeshow/flyer%202.jpg)
