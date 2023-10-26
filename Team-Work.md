@@ -310,6 +310,13 @@ We mainly display three aspects in the poster
 ### [Download poster pdf file](https://github.com/UQdeco3500/ChatGPT3500/blob/main/tradeshow/3500%20poster.pdf)
 
 ## Powerpoint:
+![Powerpoint page 1](https://github.com/UQdeco3500/ChatGPT3500/blob/63672aa3231a964a26c7284092beec4992876b95/image/PPT%201.png width="700")
+![Powerpoint page 2](https://github.com/UQdeco3500/ChatGPT3500/blob/63672aa3231a964a26c7284092beec4992876b95/image/PPT%202.png width="700")
+![Powerpoint page 3](https://github.com/UQdeco3500/ChatGPT3500/blob/63672aa3231a964a26c7284092beec4992876b95/image/PPT%203.png width="700")
+![Powerpoint page 4](https://github.com/UQdeco3500/ChatGPT3500/blob/63672aa3231a964a26c7284092beec4992876b95/image/PPT%204.png width="700")
+![Powerpoint page 5](https://github.com/UQdeco3500/ChatGPT3500/blob/63672aa3231a964a26c7284092beec4992876b95/image/PPT%205.png width="700")
+![Powerpoint page 6](https://github.com/UQdeco3500/ChatGPT3500/blob/63672aa3231a964a26c7284092beec4992876b95/image/PPT%206.png width="700")
+![Powerpoint page 7](https://github.com/UQdeco3500/ChatGPT3500/blob/63672aa3231a964a26c7284092beec4992876b95/image/PPT%207.png width="700")
 
 ## Flyer:
 <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/62b65a3fe169aa5408bc6185f186c8f805e30219/tradeshow/flyer%201.jpg" alt="flyer 1" /> <br>
