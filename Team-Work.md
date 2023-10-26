@@ -255,5 +255,61 @@ The new mediterranean diet pyramid has the same food categories but advocates fo
 ### Example:
 ![Asset example](https://github.com/UQdeco3500/ChatGPT3500/blob/aa3560c95e5a4b3166692eb87110d852349007a1/image/Asset%20example.png)
 ### [All Asset](https://github.com/UQdeco3500/ChatGPT3500/tree/e01cf3cc62411f738d4f0c340d0e5dfd4c1cd1ad/asset)
+
 # Week 11 (***Stand-up two***)
+This week, we iterated over the Mid-fidelity prototype again and basically implemented the code required for the project 
+
+## Second Iteration
+We conducted the final iteration of the prototype based on the feedback received from previous evaluations. 
+
+1. Firstly, we changed the presentation of the restaurant interface. From the original big map to a restaurant list, clicking on the list will display the specific location of the restaurant. 
+
+1. Secondly, we have added progress display for express delivery. Users can learn about the transportation status of the items they have purchased on the relevant pages. 
+
+1. Thirdly, we have added a function to display the number of users who have already purchased in the item details interface. Through this function, users can have a clearer understanding of the current order consolidation situation 
+
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/c3c6aaaa708d9ec80b2126c1b27e336e96b4cc7a/image/Second%20Iteration%201.png" height="500" alt="Second Iteration 1" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/c3c6aaaa708d9ec80b2126c1b27e336e96b4cc7a/image/Second%20Iteration%202.png" height="500" alt="Second Iteration 2" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/c3c6aaaa708d9ec80b2126c1b27e336e96b4cc7a/image/Second%20Iteration%203.png" height="500" alt="Second Iteration 3" />
+
+## Coding
+This is a partial presentation of the HTML. We finished building the front-end framework based on the prototype diagram. We have implemented the three main features we expected to show:
+### Three main function:
+1. Users can view all the healthy diets offered by the app through the shopping page of the app and can add them to the shopping cart to place an order. <br>
+**1. User can see which items the app have in the Shopping page:** <br>
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/d2204a1f9ade58b92e093653e4518440dfd2961c/image/shopping%20page.png" height="500" alt="Shopping page" /> <br>
+**2. User can choose between two different oder options(individual or group):** <br>
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/d2204a1f9ade58b92e093653e4518440dfd2961c/image/item%20page.png" height="500" alt="item page" /> <br>
+**3. The total pice will show in the cart page:** <br>
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/d2204a1f9ade58b92e093653e4518440dfd2961c/image/cart%20page.png" height="500" alt="Cart page" /> <br>
+**4. The delivery page will show all oder progress:** <br>
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/d2204a1f9ade58b92e093653e4518440dfd2961c/image/delivery%20page.png" height="500" alt="Delivery page" /> <br>
+2. the app can recommend cheap and healthy restaurants in the neighbourhood based on the user's location. <br>
+**1. Restaurant page will show nearly restaurants:** <br>
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/a67619b0add396d69ffc9f57932660563cbb526b/image/restaurant%20page.png" height="500" alt="restaurant page" /> <br>
+**2. Map page will show the exact location:** <br>
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/a67619b0add396d69ffc9f57932660563cbb526b/image/map%20page.png" height="500" alt="map page" /> <br>
+3. Users can use the chat function provided by the app to share insights on healthy eating and ways to save money, as well as share the address of the restaurant to find like-minded people to dine with them. <br>
+**1. Chat list will show all cost of living Group Chat:** <br>
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/ad094dad00bce497dcdf35995f00be80c6b2e0da/image/chat%20list.png" height="500" alt="chat list" /> <br>
+**2. Users can share their money-saving experiences or find users who are looking for a group buy together in the group chat. There is also the possibility to find users who want to go to a restaurant together.** <br>
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/ad094dad00bce497dcdf35995f00be80c6b2e0da/image/chat%20page.png" height="500" alt="caht page" /> <br>
+
+### Some HTML code:
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/54c33ddb29da28763fa98db85f37050608a67130/image/HTML%20code%20XD.png" width="700" />
+
 # Week 12
+## Poster:
+We mainly display three aspects in the poster
+
+1. Firstly, it is our problem space and target audience.
+
+1. Secondly, we provided literature support and our own interviews and surveys, and the data obtained reflects that our target users indeed have relevant needs to be met. We also considered the functions and ethical considerations that the application should have, laying the foundation for subsequent high-fidelity prototypes and final products.
+
+1. Finally, we presented the results of each iteration along the timeline, clearly explaining each change and improvement of the team.
+
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/b094475c9ce8777aa4cd37872a1917ad4943b9f3/image/poster.png" height="800" alt="poster" /> <br>
+### [Download poster pdf file](https://github.com/UQdeco3500/ChatGPT3500/blob/main/tradeshow/3500%20poster.pdf)
+
+## Powerpoint:
+
+## Flyer:
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/62b65a3fe169aa5408bc6185f186c8f805e30219/tradeshow/flyer%201.jpg" width="600" alt="flyer 1" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/62b65a3fe169aa5408bc6185f186c8f805e30219/tradeshow/flyer%202.jpg" width="600" alt="flyer 2" />
