@@ -26,9 +26,13 @@
 * [week 10](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-10)
 * [User test(User evaluation)](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#user-test-user-evaluation)
 * [Assets Finding](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#assets-finding)
-### week 11 - (***Stand-up Two***)
+### week 11 - Second Iteration & Coding (***Stand-up Two***)
 * [week 11](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-11-stand-up-two)
-### week 12 -
+* [Second Iteration]()
+* [Coding]()
+### week 12 - Poster & Tradeshow
 * [week 12](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-12)
+* [Poster]()
+* [Tradeshow]()
 
 # [Reference](https://github.com/UQdeco3500/ChatGPT3500/wiki/Reference)
