@@ -5,7 +5,8 @@
 ![proposal page 4](https://github.com/UQdeco3500/ChatGPT3500/blob/24ac47a682961ff8a6dad1acc91ede19aa51bf63/image/page%204.png)
 ![proposal page 5](https://github.com/UQdeco3500/ChatGPT3500/blob/24ac47a682961ff8a6dad1acc91ede19aa51bf63/image/page%205.png)
 # Presentation
-### Presentation PPT [PPT view link](https://www.canva.com/design/DAFsvMgR1Bc/-Jdzo8S9OrpFre8e_s-jug/view)
+### Presentation PPT 
+#### [PPT view link](https://www.canva.com/design/DAFsvMgR1Bc/-Jdzo8S9OrpFre8e_s-jug/view)
 * Problem Space: <br>There is a lack of public information about healthy eating, which has a certain impact on (public) health and society as a whole.
 * Domain: <br>
 Nutrition & eating Healthy eating habits
