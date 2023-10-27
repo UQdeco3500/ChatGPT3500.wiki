@@ -1,10 +1,15 @@
 # Week7 - Week9
-# Week 7
+In this page will show what we did between week7-week9 before our stand-up one.
+
+## Week 7
 During the week we each had to interview a target user, analyse the results of the interviews and design a corresponding function, and then complete the initial drawing of a low-prototype based on the designed function.
 ## Interview
 
 ### Interview Aim:
 We aimed to interview around 5 target users (mostly university students) to understand their current diet habits and how they manage their budget on groceries in their daily life, therefore to find out user needs which have the potential to become design opportunities in our project.
+
+### Interview Setup:
+We designed 8 questions related to healthy diet, eating habits and budget management for our target users to answer. We recruited 5 participants and get their consent to be interviewed and transcribed their results using text-based Q&A forms. All the data collected from  participants were remain anonymous in order to protect user privacy. 
 
 ### Interview Questions
 For our entire project we pre-designed 8 questions during the interview phase. <br>
@@ -165,7 +170,7 @@ According to the user findings, we listed some design opportunities which become
 **Based on the functionality proposed above, we designed a first version of the low-prototype:** <br>
 ![low-prototype](https://github.com/UQdeco3500/ChatGPT3500/blob/44d4a362402e82bdbd70f0325a4a90ca84af0af0/image/Low-Prototype%201.png) <br>
 ### [Low-prototype miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)
-# Week 8
+## Week 8
 During this week we will be completing the low-prototype. And the first user tests will be conducted based on the low-prototype.
 ## Low-Prototype
 At the beginning of week 8 we refined the Low-Prototype, as detailed in [week 7](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#low-prototype).
@@ -186,7 +191,7 @@ From the think aloud user test, we have drawn a few design implications: <br>
 1. Enable restaurant merchant to add in group chatting and they can post promotions and news in the chat according to the price category so users in group can know and discuss. This function could also enhance social features.
 1. The main page food box is not clear enough, we could better classify choices of cooked and read-to eat food and original materials for users.
 
-# Week 9
+## Week 9
 During this week we'll be completing the first iteration of functionality and design, and finishing up mid-prototype development.<br>
 ## First Iteration
 This week we started by modifying and enriching the low-fidelity model based on the previous user test to make the app's functionality more reasonable and useful.<br>
