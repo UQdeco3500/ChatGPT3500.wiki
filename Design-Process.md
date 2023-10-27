@@ -76,12 +76,12 @@ We conducted the user test again, and then we used the key information given by 
 5. Allow sharing restaurant links in group chats.
 6. Show the number of users who have participated in group purchases or made individual purchases on the product page.
 
-### Final Prototype
+## Final Prototype
 <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/d2204a1f9ade58b92e093653e4518440dfd2961c/image/shopping%20page.png" height="500" alt="Shopping page" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/3aa54b80e0247f87168935db0e3a4177bb76c96d/image/delivery%20page.png" height="500" alt="Delivery page" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/a67619b0add396d69ffc9f57932660563cbb526b/image/restaurant%20page.png" height="500" alt="restaurant page" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/a67619b0add396d69ffc9f57932660563cbb526b/image/map%20page.png" height="500" alt="map page" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/ad094dad00bce497dcdf35995f00be80c6b2e0da/image/chat%20list.png" height="500" alt="chat list" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/ad094dad00bce497dcdf35995f00be80c6b2e0da/image/chat%20page.png" height="500" alt="caht page" /> <br>
 
 ### [Final Prototype show link]()
 
-### Roles List
+## Roles List
 Yangliang Liang
 Responsible for editing and managing daily WIKI, making the storyboard, application development and maintaining continuous records of project progress.
 
@@ -96,7 +96,7 @@ Responsible for project development and preliminary data investigation. Helped t
 
 Xiyue Chen
 Domain research, user research and data analysis, low-fi prototype (map page), user evaluation, image assets collecting and referencing, poster design and develop, presentation
-Reference
+## Reference:
 SteelKiwi Medium: https://steelkiwi.medium.com/developing-a-diet-and-nutrition-app-features-monetization-strategies-d711936eac38 
 
 Pew Research Center: https://www.pewresearch.org/social-trends/2019/05/22/a-rising-share-of-undergraduates-are-from-poor-families-especially-at-less-selective-colleges/ 
