@@ -11,3 +11,6 @@ UQ (2022). https://extend.uq.edu.au/courses/course-v1:UQ+NUTR1023+7280_80225/cou
 Estruch, R., Ros, E., Salas-Salvadó, J., Covas, M.-I., Corella, D., Arós, F., Gómez-Gracia, E., Ruiz-Gutiérrez, V., Fiol, M., Lapetra, J., Lamuela-Raventos, R. M., Serra-Majem, L., & [et al.]. (2018, June 21). Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts. Retrieved from https://www.nejm.org/doi/full/10.1056/NEJMoa1800389
 
 None. (2023). Mediterranean Diet vs Macrobiotics. Macrobiotics. Retrieved from https://shimacrobiotics.org/mediterranean-diet-vs-macrobiotics/?gad=1&gclid=Cj0KCQjw7JOpBhCfARIsAL3bobfkWprTcHItbgo0r6IcJuvUkii4AZqFgbIXpsoNM9pFUmiBc5VIvcIaArgsEALw_wcB
+
+[All Assets reference](https://github.com/UQdeco3500/ChatGPT3500/blob/2334febaf14baa2b17b8e2d5a6ef554274b291a4/asset/Assets%20reference)
+[Assets reference docement](https://github.com/UQdeco3500/ChatGPT3500/blob/2334febaf14baa2b17b8e2d5a6ef554274b291a4/asset/Assets%20reference.docx)
