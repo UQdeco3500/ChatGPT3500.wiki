@@ -14,7 +14,7 @@
 
 "A healthier you, wherever you are. Psychology is the key to lasting change." (Saeju Jeong, 2008). The prevailing approach to assist individuals in achieving a healthy diet focuses on psychology, recommended dietary plans, and health advice. Although this has raised awareness of healthy eating in society, it still has limitations. Those who aspire to lead a healthy lifestyle tend to make conscious choices regarding their diet and habits, which can easily lead to the formation of a healthy eating plan and self-maintenance of health. However, the income of many people may not support the standards of self-formed health consciousness. There is a lack of products that specifically address providing economic support for healthy eating.
 
-Recognizing this limitation, we propose an innovative solution to enhance the dietary intake of healthy food among low-income populations in Australia. 
+Recognizing this limitation, we propose an innovative solution to enhance the dietary intake of healthy food among low-income populations in Australia, especially for University Students
 1.Offer healthy food at discounted prices through group purchases.
 2.The application exclusively provides healthy food.
 3.Support a map feature for health restaurants.
