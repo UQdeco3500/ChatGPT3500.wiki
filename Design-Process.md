@@ -81,3 +81,36 @@ We conducted the user test again, and then we used the key information given by 
 
 ### [Final Prototype show link]()
 
+### Roles List
+Yangliang Liang
+Responsible for editing and managing daily WIKI, making the storyboard, application development and maintaining continuous records of project progress.
+
+Qingyi Wang
+Making the storyboard, production and iteration of project prototype, literature support, competitive analysis, user experience design, heuristic evaluation, design process, ethical considerations, tradeshow.
+
+Ziyan Pang
+Define domain research and problem space, literature review, user test, analysis and draw design implications, user experience design,  image assets collecting and referencing, brochure design and development, presentation
+
+Jianing Li
+Responsible for project development and preliminary data investigation. Helped team members complete the recording work for week 11 and week 12 of the wiki.
+
+Xiyue Chen
+Domain research, user research and data analysis, low-fi prototype (map page), user evaluation, image assets collecting and referencing, poster design and develop, presentation
+Reference
+SteelKiwi Medium: https://steelkiwi.medium.com/developing-a-diet-and-nutrition-app-features-monetization-strategies-d711936eac38 
+
+Pew Research Center: https://www.pewresearch.org/social-trends/2019/05/22/a-rising-share-of-undergraduates-are-from-poor-families-especially-at-less-selective-colleges/ 
+
+Australian Council of Social Service: https://povertyandinequality.acoss.org.au/poverty/ 
+
+University of Queensland: https://study.uq.edu.au/university-life/living-in-brisbane/cost-living 
+
+Northern Virginia Magazine: https://northernvirginiamag.com/health/nutrition-features/2018/08/10/mediterranean-diet-experiment/ 
+
+New England Journal of Medicine: https://www.nejm.org/doi/full/10.1056/NEJMoa1800389 
+
+New South Wales Department of Communities and Justice: https://www.facs.nsw.gov.au/providers/housing/affordable/about/chapters/who-are-very-low-to-moderate-income-earners 
+
+Noom: https://www.noom.com/about-us/ 
+
+VicHealth (Victorian Health Promotion Foundation): https://www.vichealth.vic.gov.au/sites/default/files/HealthEquity-Healthy-eating-review.pdf 
