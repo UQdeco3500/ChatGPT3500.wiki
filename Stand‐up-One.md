@@ -2,6 +2,10 @@
 # Week 7
 During the week we each had to interview a target user, analyse the results of the interviews and design a corresponding function, and then complete the initial drawing of a low-prototype based on the designed function.
 ## Interview
+
+### Interview Aim:
+We aimed to interview around 5 target users (mostly university students) to understand their current diet habits and how they manage their budget on groceries in their daily life, therefore to find out user needs which have the potential to become design opportunities in our project.
+
 ### Interview Questions
 For our entire project we pre-designed 8 questions during the interview phase. <br>
 1. How much money do you spend on food every week? <br>
