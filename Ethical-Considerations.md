@@ -37,15 +37,15 @@ Potential Issues: Disputes and errors between healthy food suppliers and users t
 ### Security
 
 Taking Responsibility:
-The application needs to undergo audits to ensure that the food from healthy food suppliers and healthy restaurants complies with relevant food safety standards and maintains their good reputation.
-The application needs to undergo audits to ensure that the nutritional content of the food from healthy restaurants is rich and follows the structure of the Mediterranean diet pattern.
-Users may post discriminatory, hateful, or other inappropriate content in online group chats that harm others.
-Comprehensive encryption of data for stakeholders and risk reduction for data breaches through technical means.
+1. The application needs to undergo audits to ensure that the food from healthy food suppliers and healthy restaurants complies with relevant food safety standards and maintains their good reputation.
+1. The application needs to undergo audits to ensure that the nutritional content of the food from healthy restaurants is rich and follows the structure of the Mediterranean diet pattern.
+1. Users may post discriminatory, hateful, or other inappropriate content in online group chats that harm others.
+1. Comprehensive encryption of data for stakeholders and risk reduction for data breaches through technical means.
 
 Not Taking Responsibility:
-Users engaging in discriminatory, hateful, or other inappropriate behavior towards others in offline social interactions.
-Data losses caused by users sharing their accounts with others.
-Damage to goods during delivery by delivery companies.
+1. Users engaging in discriminatory, hateful, or other inappropriate behavior towards others in offline social interactions.
+1. Data losses caused by users sharing their accounts with others.
+1. Damage to goods during delivery by delivery companies.
 
 ### Privacy
 
