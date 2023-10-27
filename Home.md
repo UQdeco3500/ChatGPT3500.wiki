@@ -1,5 +1,5 @@
 # Hello! Welcome ChatGPT3500!
-### [Proposal](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-6)
+### [Proposal](https://github.com/UQdeco3500/ChatGPT3500/wiki/Proposal)
 ### [Stand-up one](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-9-stand-up-one)
 ### [Stand-up two](https://github.com/UQdeco3500/ChatGPT3500/wiki/Team-Work#week-11-stand-up-two)
 ### [Design Process](https://github.com/UQdeco3500/ChatGPT3500/wiki/Design-Process)
