@@ -1,3 +1,14 @@
+## Poster
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/b094475c9ce8777aa4cd37872a1917ad4943b9f3/image/poster.png" height="800" alt="poster" /> <br>
+### [Download poster pdf file](https://github.com/UQdeco3500/ChatGPT3500/blob/main/tradeshow/3500%20poster.pdf)
+
+## Flyer
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/62b65a3fe169aa5408bc6185f186c8f805e30219/tradeshow/flyer%201.jpg" alt="flyer 1" /> <br>
+### [Flyer 1 link](https://github.com/UQdeco3500/ChatGPT3500/blob/62b65a3fe169aa5408bc6185f186c8f805e30219/tradeshow/flyer%201.jpg)
+<img src="https://github.com/UQdeco3500/ChatGPT3500/blob/62b65a3fe169aa5408bc6185f186c8f805e30219/tradeshow/flyer%202.jpg" alt="flyer 2" /> <br>
+### [Flyer 2 link](https://github.com/UQdeco3500/ChatGPT3500/blob/62b65a3fe169aa5408bc6185f186c8f805e30219/tradeshow/flyer%202.jpg)
+
+
 ## Promble space: 
 "These conditions, in turn, have a profound influence over diets and the social distribution of healthy eating in Australia. People with less money, less education, insecure working conditions, and poor living conditions are more likely to experience food insecurity and have higher levels of diet-related diseases." (Sharon Friel, 2015). Therefore, what we are exploring is how to ensure an adequate intake of healthy food among low-income populations in Australia to safeguard their health. As mentioned in the literature, insufficient consumption of healthy food increases the incidence of diet-related diseases, which has a significant negative impact on society as a whole.
 
