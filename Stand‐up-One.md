@@ -219,6 +219,7 @@ The seminal study providing evidence for the benefits of the Mediterranean diet 
 
 The new mediterranean diet pyramid has the same food categories but advocates for less carbs since modern life is more sedentary.The Mediterranean diet and the macrobiotic diet are both great for heart health, obesity, and chronic disease because of the large portions of food being healthy vegetables, fruits, nuts, seeds, and grains. <br>
 
+### Mid-Prototype
 After completing the iteration we immediately started working on the medium fidelity prototype. We used **Abode XD** as the prototyping software for the medium-fidelity prototype, because our team is most proficient in this software, and the view function of Abode XD is very convenient for subsequent user testing.<br>
 ### XD prototype drawings:
 ![mid-prototype](https://github.com/UQdeco3500/ChatGPT3500/blob/488cf0f67cc402fb11263f20742c98720edb92cc/image/mid2.png)
