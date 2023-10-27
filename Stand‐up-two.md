@@ -1,8 +1,15 @@
 # Week10 - Week12
+This page will show what we did before stand-up two (week11) and tradeshow (week13).
 
 ## Week 10
 This week we started with a second user test (User evaluation) based on the mid-prototype to summarise and update our design. After this work, the team started to prepare for the final high-fidelity prototype, and by the end of the week we had finished collecting the pre-production materials (text descriptions of the products in the app, pictures).<br>
 ## User test (User evaluation)
+### User test Aim:
+Compare with last Think Aloud test for low-fidelity prototype, this new testing session for our mid-fidelity prototype mainly expect to find out users’ thoughts on the prototype theme styles, word usage ( ways of expression on different functions or buttons) of our current user interfaces, at the same time looked for suggestions and reflections from participants about the functioning setting in our prototype. Users are welcome to provide suggestions for us to improve the prototype as well.
+
+### User Test setting:
+Compare with last testing session, this test we only invited 3 participants and asked them to click around the mid-fidelity prototype individually.  We asked users to click each of the buttons to view through different pages and record their impressions and feedback of our current prototype using Miro board.
+
 ### test results:
 We found three participants to do the user evaluation of our mid-fidelity prototype mentioned above. We used Think Aloud method to ask users click each of the buttons to view through different pages and record their impressions and feedback of our current prototype using Miro board. The results are shown below.<br>
 ![user evaluation results](https://github.com/UQdeco3500/ChatGPT3500/blob/488cf0f67cc402fb11263f20742c98720edb92cc/image/mid-user%20test.png)
