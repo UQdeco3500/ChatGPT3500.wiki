@@ -79,22 +79,22 @@ We conducted the user test again, and then we used the key information given by 
 ## Final Prototype
 <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/d2204a1f9ade58b92e093653e4518440dfd2961c/image/shopping%20page.png" height="500" alt="Shopping page" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/3aa54b80e0247f87168935db0e3a4177bb76c96d/image/delivery%20page.png" height="500" alt="Delivery page" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/a67619b0add396d69ffc9f57932660563cbb526b/image/restaurant%20page.png" height="500" alt="restaurant page" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/a67619b0add396d69ffc9f57932660563cbb526b/image/map%20page.png" height="500" alt="map page" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/ad094dad00bce497dcdf35995f00be80c6b2e0da/image/chat%20list.png" height="500" alt="chat list" /> <img src="https://github.com/UQdeco3500/ChatGPT3500/blob/ad094dad00bce497dcdf35995f00be80c6b2e0da/image/chat%20page.png" height="500" alt="caht page" /> <br>
 
-### [Final Prototype show link]()
+### [Final Prototype show link](https://github.com/UQdeco3500/ChatGPT3500/wiki/Prototype)
 
 ## Roles List
-Yangliang Liang
+#### Yangliang Liang
 Responsible for editing and managing daily WIKI, making the storyboard, application development and maintaining continuous records of project progress.
 
-Qingyi Wang
+#### Qingyi Wang
 Making the storyboard, production and iteration of project prototype, literature support, competitive analysis, user experience design, heuristic evaluation, design process, ethical considerations, tradeshow.
 
-Ziyan Pang
+#### Ziyan Pang
 Define domain research and problem space, literature review, user test, analysis and draw design implications, user experience design,  image assets collecting and referencing, brochure design and development, presentation
 
-Jianing Li
+#### Jianing Li
 Responsible for project development and preliminary data investigation. Helped team members complete the recording work for week 11 and week 12 of the wiki.
 
-Xiyue Chen
+#### Xiyue Chen
 Domain research, user research and data analysis, low-fi prototype (map page), user evaluation, image assets collecting and referencing, poster design and develop, presentation
 ## Reference:
 SteelKiwi Medium: https://steelkiwi.medium.com/developing-a-diet-and-nutrition-app-features-monetization-strategies-d711936eac38 
