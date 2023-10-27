@@ -177,6 +177,12 @@ At the beginning of week 8 we refined the Low-Prototype, as detailed in [week 7]
 ### [Low-prototype miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)
 
 ## User test
+### User test Aim: 
+We used Think Aloud to do user test regarding our first low-fidelity prototype, aiming to find out if users could understand the basic setting and structure of the prototype properly, and to find out if the current feature outlines could meet users’ needs effectively. Users are welcome to provide suggestions for us to improve the prototype as well.
+
+### User test setting: 
+In the Think Aloud test, 5 participants were recruited and was asked to click around the low-fi prototype individually. The participants were encouraged to talk about any ideas and questions regarding different user interfaces immediately during the testing rounds, and interviewers recorded their thoughts using Miro board.
+
 ### User test process
 After completing the Low-Prototype we performed the first user test on the prototype. <br>
 The picture is a record of what we did during the test: <br>
@@ -206,6 +212,13 @@ Modifications to the prototype include, but are not limited to:<br>
 
 ### [Low-prototype miro link](https://miro.com/app/board/uXjVMlEUr-U=/?share_link_id=868517055151)
 ## Mid-Prototype
+### Mediterranean diet
+A factor to consider with heart disease is the link of dietary patterns to foods which cause inflammation. This is found in the typical western style, takeaway driven lifestyle. The Mediterranean diet works against this CVD causation, particularly with its fish intake being rich in Omega 3 fatty acids, which thin the blood and improves vessel elasticity. Likeliness of blood clots and blocking blood flow is therefore lowered considerably with these food choices, which is yet another benefit to the Mediterranean diet decreasing risk of CVD.<br>
+
+The seminal study providing evidence for the benefits of the Mediterranean diet is the PREDIMED study, which is a randomised controlled trial on over 7000 individuals. This study showed that the Mediterranean diet can significantly reduce the incidence of cardiovascular disease events over a relatively long period of time.<br>
+
+The new mediterranean diet pyramid has the same food categories but advocates for less carbs since modern life is more sedentary.The Mediterranean diet and the macrobiotic diet are both great for heart health, obesity, and chronic disease because of the large portions of food being healthy vegetables, fruits, nuts, seeds, and grains. <br>
+
 After completing the iteration we immediately started working on the medium fidelity prototype. We used **Abode XD** as the prototyping software for the medium-fidelity prototype, because our team is most proficient in this software, and the view function of Abode XD is very convenient for subsequent user testing.<br>
 ### XD prototype drawings:
 ![mid-prototype](https://github.com/UQdeco3500/ChatGPT3500/blob/488cf0f67cc402fb11263f20742c98720edb92cc/image/mid2.png)
