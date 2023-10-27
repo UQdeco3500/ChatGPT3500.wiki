@@ -12,5 +12,5 @@ Estruch, R., Ros, E., Salas-Salvadó, J., Covas, M.-I., Corella, D., Arós, F., 
 
 None. (2023). Mediterranean Diet vs Macrobiotics. Macrobiotics. Retrieved from https://shimacrobiotics.org/mediterranean-diet-vs-macrobiotics/?gad=1&gclid=Cj0KCQjw7JOpBhCfARIsAL3bobfkWprTcHItbgo0r6IcJuvUkii4AZqFgbIXpsoNM9pFUmiBc5VIvcIaArgsEALw_wcB
 
-[All Assets reference](https://github.com/UQdeco3500/ChatGPT3500/blob/2334febaf14baa2b17b8e2d5a6ef554274b291a4/asset/Assets%20reference)
-[Assets reference docement](https://github.com/UQdeco3500/ChatGPT3500/blob/2334febaf14baa2b17b8e2d5a6ef554274b291a4/asset/Assets%20reference.docx)
+### [All Assets reference](https://github.com/UQdeco3500/ChatGPT3500/blob/2334febaf14baa2b17b8e2d5a6ef554274b291a4/asset/Assets%20reference)
+### [Assets reference docement](https://github.com/UQdeco3500/ChatGPT3500/blob/2334febaf14baa2b17b8e2d5a6ef554274b291a4/asset/Assets%20reference.docx)
